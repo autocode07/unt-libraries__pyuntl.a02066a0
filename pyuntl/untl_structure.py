@@ -205,7 +205,7 @@ class UNTLElement(object):
         return len(str(untldict))
 
 
-class FormGenerator(object):
+class FormGenerator():
     def __init__(self, **kwargs):
         self.adjustable_items = []
         self.element_groups = self.create_form_data(**kwargs)
