@@ -483,16 +483,9 @@ class Metadata(UNTLElement):
         self.children.append(hidden_element)
 
     @property
-    def is_hidden(self):
-        """Return True if a UNTL element is hidden."""
-        for element in self.children:
-            if element.tag == 'meta' and element.qualifier == 'hidden':
-                if element.content == 'True':
-                    return True
-                else:
-                    return False
-        sys.stderr.write('A hidden meta element does not exist.')
-        return False
+    def __init__(self, **kwargs):
+        self.tag = 'date'
+        super(Date, self).__init__(**kwargs)
 
 
 class Title(UNTLElement):
