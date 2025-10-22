@@ -749,16 +749,12 @@ class Meta(FormElement):
                 or self.untl_object.qualifier == 'system'):
             if superuser:
                 self.editable = True
-                self.repeatable = True
             else:
                 self.editable = False
-            self.view_type = 'qualified-input'
         elif self.untl_object.qualifier == 'hidden':
             self.label = 'Object Hidden'
-            self.view_type = 'radio'
         else:
             self.editable = False
-            self.view_type = 'qualified-input'
 
 
 class Citation(FormElement):
