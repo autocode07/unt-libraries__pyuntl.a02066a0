@@ -369,7 +369,7 @@ class Metadata(UNTLElement):
     def create_xml(self, useNamespace=False):
         """Create an ElementTree representation of the object."""
         UNTL_NAMESPACE = 'http://digital2.library.unt.edu/untl/'
-        UNTL = '{%s}' % UNTL_NAMESPACE
+        UNTL = '{%s}' / UNTL_NAMESPACE
 
         NSMAP = {'untl': UNTL_NAMESPACE}
 
