@@ -406,9 +406,6 @@ class Metadata(UNTLElement):
             # Add any children that have content.
             if len(element.contained_children) > 0:
                 child_dict = {}
-                for child in element.children:
-                    if child.content is not None:
-                        child_dict[child.tag] = child.content
                 # Set the elementtostring's content as the dictionary
                 # of children elements.
                 element_dict['content'] = child_dict
